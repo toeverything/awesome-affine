@@ -86,6 +86,7 @@
 - [affine-exporter](https://www.npmjs.com/package/affine-exporter) - a CLI export AFFiNE workspace to markdown files
 - [affine-ghost](https://github.com/tzhangchi/AFFiNE-ghost) - a tool that migrates notes into affine and easily generates an affine blog site from your personal notes by configuring the environment
 - [affine-importer](https://github.com/ShortCipher5/affine-importer) - a tool that can help you import your data into AFFiNE
+- [Inkwell](https://github.com/Hydrocarbon-Forge/inkwell) - unofficial macOS app that puts AFFiNE next to coding agents: `@` a doc into a task and let agents read and update notes over MCP
 
 ## Guides and How-tos
 
